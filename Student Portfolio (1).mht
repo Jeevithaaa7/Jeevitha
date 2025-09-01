@@ -1,0 +1,121 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html
+Subject: Student Portfolio
+Date: Mon, 1 Sep 2025 14:04:48 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--CvhQrXuZanW4cA9mIpVM69mC2x9v6n7t4AVAPnS3mj----"
+
+
+------MultipartBoundary--CvhQrXuZanW4cA9mIpVM69mC2x9v6n7t4AVAPnS3mj----
+Content-Type: text/html
+Content-ID: <frame-66822D771B0623C396979D7E93183B59@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html
+
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body>Here’s the full portfolio HTML code you uploaded:
+
+
+
+
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/pooja.%20css.css">
+
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1 class="logo">My Portfolio</h1>
+      <ul>
+        <li><a href="http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html#home">Home</a></li>
+        <li><a href="http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html#about">About</a></li>
+        <li><a href="http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html#projects">Projects</a></li>
+        <li><a href="http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html#skills">Skills</a></li>
+        <li><a href="http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/jeevitha.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="section">
+    <div class="content">
+      <h2>Hello, I'm <span class="highlight">Jeevitha.G</span></h2>
+      <p>A passionate student showcasing academic and technical achievements.</p>
+      <button>Download Resume</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a student of Jeevitha.G [B.sc.Computer science], currently studying at [Thiruvalluver University].  
+      I am interested in web development, problem solving, and creating innovative projects.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>A short description of your project goes here.</p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>Another project description here.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML, CSS, JavaScript</li>
+      <li>Java / Python</li>
+      <li>Database (MySQL / MongoDB)</li>
+      <li>Git &amp; GitHub</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required="">
+      <input type="email" id="email" placeholder="Your Email" required="">
+      <textarea id="message" placeholder="Your Message" required=""></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p class="socials">
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a> | 
+      <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Jeevitha.G| Student Portfolio</p>
+  </footer>
+
+  
+
+
+
+⚡ Do you want me to replace the names (Kamalesh.R in Home and Papitha.B in Footer) with your name directly in this code?
+
+</body></html>
+------MultipartBoundary--CvhQrXuZanW4cA9mIpVM69mC2x9v6n7t4AVAPnS3mj----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: http://VeFoLjGcMUxr9U3:CILbojs2sYF0cTP@localhost:25105/storage/emulated/0/pooja.%20css.css
+
+@charset "utf-8";
+
+
+------MultipartBoundary--CvhQrXuZanW4cA9mIpVM69mC2x9v6n7t4AVAPnS3mj------
